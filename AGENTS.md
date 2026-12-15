@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Landing sections live in `src/components/landing/`, one file per section, composed in `src/routes/index.tsx` — keeps the copy for each section in one place.
+- Every WhatsApp/demo link comes from `src/lib/whatsapp.ts` — number, message and demo destination change in one file.
+- Colors, shadows, cutout shapes and animations are tokens/classes in `src/styles.css`; components use them, never raw colors — keeps the brand palette consistent.
+- Scroll entrance animation uses `Reveal` (`src/components/landing/Reveal.tsx`); above-the-fold content uses the CSS `rise` class so it shows before client code loads.
