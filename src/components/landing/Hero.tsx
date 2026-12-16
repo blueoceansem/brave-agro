@@ -17,9 +17,9 @@ export function Hero() {
   return (
     <section id="topo" className="relative overflow-hidden bg-night text-paper">
       <picture>
-        <source media="(min-width: 1024px)" srcSet="/brave-agro/lavoura-desktop.jpg" />
+        <source media="(min-width: 1024px)" srcSet="/brave-agro/lavoura-desktop-hd.webp" />
         <img
-          src="/brave-agro/lavoura-mobile.jpg"
+          src="/brave-agro/lavoura-mobile-hd.webp"
           alt="Lavoura com linhas de cultivo ao amanhecer"
           className="hero-photo"
           fetchPriority="high"
