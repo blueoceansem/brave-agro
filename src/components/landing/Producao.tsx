@@ -1,9 +1,5 @@
 import { Beef, Citrus, Wheat, type LucideIcon } from "lucide-react";
 
-import graos from "@/assets/colheita-graos.webp.asset.json";
-import gado from "@/assets/gado-pasto.webp.asset.json";
-import pomar from "@/assets/pomar-laranja.webp.asset.json";
-
 import { Reveal } from "./Reveal";
 
 type Item = {
@@ -20,8 +16,8 @@ const items: Item[] = [
   {
     name: "Grãos",
     text: "acompanhe os custos de cada safra, do plantio à colheita, com controle de insumos e diesel por talhão.",
-    image: graos.url,
-    alt: "Colheitadeira vista de cima na lavoura de grãos",
+    image: "/brave-agro/soja.jpg",
+    alt: "Mãos examinando uma planta de soja na lavoura",
     cut: "cut-a",
     icon: Wheat,
     iconClass: "icon-wiggle",
@@ -29,8 +25,8 @@ const items: Item[] = [
   {
     name: "Fruticultura",
     text: "saiba quanto custa produzir em cada talhão e acompanhe os gastos de cada pomar.",
-    image: pomar.url,
-    alt: "Pomar de laranja ao entardecer",
+    image: "/brave-agro/pomar.jpg",
+    alt: "Mão examinando laranjas no pomar",
     cut: "cut-b",
     icon: Citrus,
     iconClass: "icon-spin",
@@ -38,8 +34,8 @@ const items: Item[] = [
   {
     name: "Pecuária",
     text: "controle os gastos da criação, o estoque de insumos e a manutenção das máquinas em um só lugar.",
-    image: gado.url,
-    alt: "Gado nelore no pasto",
+    image: "/brave-agro/pecuaria.jpg",
+    alt: "Gado nelore atravessando o pasto",
     cut: "cut-c",
     icon: Beef,
     iconClass: "icon-float",

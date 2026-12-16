@@ -1,7 +1,5 @@
 import type { CSSProperties } from "react";
 
-import heroDesktop from "@/assets/trator-entardecer-desktop.webp.asset.json";
-import heroMobile from "@/assets/trator-entardecer-mobile.webp.asset.json";
 import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 import { CtaButton } from "./CtaButton";
@@ -19,10 +17,10 @@ export function Hero() {
   return (
     <section id="topo" className="relative overflow-hidden bg-night text-paper">
       <picture>
-        <source media="(min-width: 1024px)" srcSet={heroDesktop.url} />
+        <source media="(min-width: 1024px)" srcSet="/brave-agro/lavoura-desktop.jpg" />
         <img
-          src={heroMobile.url}
-          alt="Trator na lavoura ao entardecer"
+          src="/brave-agro/lavoura-mobile.jpg"
+          alt="Lavoura com linhas de cultivo ao amanhecer"
           className="hero-photo"
           fetchPriority="high"
           loading="eager"

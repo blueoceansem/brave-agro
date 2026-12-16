@@ -29,7 +29,7 @@ export function Header() {
       )}
     >
       <div className="shell flex h-[68px] items-center justify-between gap-6">
-        <a href="#topo" className="shrink-0" aria-label="Brave Agro">
+        <a href="https://braveagro.com.br/" className="shrink-0" aria-label="Brave Agro">
           <img src={logo.url} alt="Brave Agro" width={300} height={110} className="h-9 w-auto" />
         </a>
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Seções">

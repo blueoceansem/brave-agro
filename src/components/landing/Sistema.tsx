@@ -1,7 +1,6 @@
 import { useState, type CSSProperties } from "react";
 
 import logo from "@/assets/brave-agro-logo-branco.webp.asset.json";
-import maquina from "@/assets/colheitadeira.webp.asset.json";
 import { DEMO_URL } from "@/lib/whatsapp";
 import { cn } from "@/lib/utils";
 
@@ -137,8 +136,8 @@ export function Sistema() {
           <Reveal variant="right" delay={150} className="flex flex-col gap-10">
             <div className="cut-b hidden bg-paper p-[3px] drop-shadow-xl lg:block">
               <img
-                src={maquina.url}
-                alt="Colheitadeira trabalhando na lavoura"
+                src="/brave-agro/maquinario.jpg"
+                alt="Técnico inspecionando um implemento agrícola"
                 loading="lazy"
                 decoding="async"
                 width={900}

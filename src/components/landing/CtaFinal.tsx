@@ -30,7 +30,9 @@ export function CtaFinal() {
       </section>
       <footer className="bg-ink pt-10 pb-28 text-sage md:pb-10">
         <div className="shell flex items-center justify-between gap-6">
-          <img src={logo.url} alt="Brave Agro" width={300} height={110} loading="lazy" className="h-8 w-auto" />
+          <a href="https://braveagro.com.br/" className="shrink-0">
+            <img src={logo.url} alt="Brave Agro" width={300} height={110} loading="lazy" className="h-8 w-auto" />
+          </a>
           <p className="text-sm">© 2026 Brave Agro</p>
         </div>
       </footer>
