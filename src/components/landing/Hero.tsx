@@ -30,7 +30,7 @@ export function Hero() {
       {/* legibility gradients */}
       <div
         aria-hidden
-        className="absolute inset-0 bg-linear-to-b from-night/60 via-transparent via-20% to-transparent lg:bg-linear-to-r lg:from-night lg:via-night/70 lg:via-40% lg:to-transparent lg:to-70%"
+        className="absolute inset-0 bg-linear-to-b from-night/40 via-transparent via-25% to-transparent lg:bg-linear-to-r lg:from-night lg:via-night/60 lg:via-40% lg:to-transparent lg:to-70%"
       />
       <div
         aria-hidden
